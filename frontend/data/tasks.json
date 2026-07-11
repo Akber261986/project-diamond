@@ -1,0 +1,38 @@
+[
+  {
+    "task": "Task 1",
+    "description": "Description 1",
+    "date": "2026-07-08",
+    "completed": false
+  },
+  {
+    "task": "Task 2",
+    "description": "Description 2",
+    "date": "2026-07-09",
+    "completed": false
+  },
+  {
+    "task": "Task 3",
+    "description": "Description 3",
+    "date": "2026-07-10",
+    "completed": false
+  },
+  {
+    "task": "Deep Work",
+    "description": "worked on a nextjs project",
+    "date": "2026-07-11",
+    "completed": true
+  },
+  {
+    "task": "Fiver improvment",
+    "description": "Today i add a new gig in my fiver's account",
+    "date": "2026-07-11",
+    "completed": true
+  },
+  {
+    "task": "Social Media",
+    "description": "Today i post on linkedin and x twitter",
+    "date": "2026-07-11",
+    "completed": true
+  }
+]
