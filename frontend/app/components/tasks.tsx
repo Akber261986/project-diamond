@@ -1,5 +1,5 @@
 import { getTasks } from "@/app/lib/store";
-import type { Task } from "@/app/lib/store";
+import type { Task } from "@/app/lib/types";
 
 const dayGradients = [
   "from-violet-500/20 via-fuchsia-500/10 to-transparent",

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getTasks, saveTasks } from "@/app/lib/store";
-import type { Task } from "@/app/lib/store";
+import type { Task } from "@/app/lib/types";
 
 export async function GET() {
   const tasks = await getTasks();
